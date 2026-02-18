@@ -1,0 +1,31 @@
+# ─── Gmail Settings ───
+gmail_label: "Google Alerts"          # Label/folder to read alerts from
+gmail_credentials_file: "credentials.json"  # OAuth client secrets file
+gmail_token_file: "token.json"              # Auto-generated after first auth
+
+# ─── Scoring Settings ───
+recency_cutoff_hours: 48              # Drop stories older than this
+max_suggestions: 8                    # Number of top stories to show
+
+keywords:
+  - "Claude"
+  - "LLM"
+  - "AI agent"
+  - "open source model"
+  - "GPT"
+  - "generative AI"
+  - "machine learning"
+  - "transformer"
+
+# ─── Content Generation ───
+writing_persona: >
+  You are a knowledgeable tech writer who explains complex AI topics clearly
+  and engagingly. Your tone is conversational but authoritative. You use
+  concrete examples and avoid unnecessary jargon.
+
+# ─── LLM Provider ───
+# Options: gemini, kimi, ollama
+llm_provider: "gemini"
+
+# Ollama-specific (only used when llm_provider is "ollama")
+ollama_model: "llama3"
